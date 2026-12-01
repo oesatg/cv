@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Osman Esat Gürler - CV</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="cv-container">
+    <header class="cv-header">
+      <h1>Osman Esat Gürler</h1>
+      <p class="subtitle">Yönetim Bilişim Sistemleri 2. Sınıf Öğrencisi | Boğaziçi Üniversitesi</p>
+      <div class="contact-bar">
+        <span>📍 İstanbul, Levent</span>
+        <span>📞 +90 (507) 185 77 55</span>
+        <span>✉️ <a href="mailto:ogurler11@gmail.com">ogurler11@gmail.com</a></span>
+      </div>
+    </header>
+
+    <section>
+      <h2>Hakkımda</h2>
+      <p>
+        Kişilerarası becerilere ve iş ahlakına sahip, deneyim elde etmek isteyen üniversite 2. sınıf öğrencisiyim.
+        İşimde üstün hizmet sunmaya ve ekip çalışmalarına etkili olarak katılmaya hevesliyim.
+      </p>
+    </section>
+
+    <section>
+      <h2>Eğitim</h2>
+      <div class="entry">
+        <div class="entry-header">
+          <strong>Boğaziçi Üniversitesi</strong>
+          <span class="date">Eylül 2024 - Halen</span>
+        </div>
+        <p>Yönetim Bilişim Sistemleri (MIS) — 2. Sınıf Öğrencisi</p>
+      </div>
+    </section>
+
+    <section>
+      <h2>Deneyim</h2>
+      <div class="entry">
+        <div class="entry-header">
+          <strong>Etkinlik Salon Görevlisi | EURAM (Floransa, İtalya)</strong>
+          <span class="date">Haziran 2025</span>
+        </div>
+        <p>
+          Uluslararası finans konferansı kapsamında farklı ülkelerden gelen çok uluslu katılımcıların salon içi
+          yönlendirmelerini ve koordinasyonunu sağladım. Oturumların zaman planlamasına uygun ilerlemesi için teknik ekip
+          ve organizasyon komitesi arasında köprü görevi üstlendim. Sunum alanlarının hazırlığı ve kriz anlarında hızlı
+          çözümler üretilmesinde aktif rol aldım.
+        </p>
+      </div>
+    </section>
+
+    <section>
+      <h2>Projeler &amp; Liderlik</h2>
+      <div class="entry">
+        <div class="entry-header">
+          <strong>Kurucu ve Kulüp Başkanı | Boğaziçi Üniversitesi İllüzyon Topluluğu</strong>
+          <span class="date">Mart 2026 - Halen</span>
+        </div>
+        <p>
+          Üniversite bünyesinde sihirbazlık ve illüzyon sanatına ilgi duyan öğrencileri bir araya getirmek amacıyla
+          topluluğun sıfırdan kurulum süreçlerini yönettim. Topluluk içi etkinliklerin planlanması, bütçe yönetimi ve
+          üye koordinasyonu süreçlerinde aktif liderlik yürütmekteyim.
+        </p>
+      </div>
+    </section>
+
+    <section>
+      <h2>Beceriler</h2>
+      <ul class="skills-list">
+        <li><strong>Programlama/Yazılım:</strong> Python, SQL, HTML/CSS</li>
+        <li><strong>Araçlar &amp; Analiz:</strong> MS Office (Excel, PowerPoint), veri analizi araçları</li>
+        <li><strong>Sosyal Yetenekler:</strong> Takım Çalışması, Etkinlik Yönetimi, Problem Çözme</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Diller</h2>
+      <div class="tags">
+        <span class="tag">Türkçe (Anadil)</span>
+        <span class="tag">İngilizce (İleri düzey / C1)</span>
+        <span class="tag">Japonca (Başlangıç / A1)</span>
+      </div>
+    </section>
+  </main>
+
+  <!-- Chatbot Widget -->
+  <button id="chat-toggle" aria-label="Sohbeti Aç">💬 CV Asistanı</button>
+
+  <div id="chat-window" class="hidden">
+    <div class="chat-header">
+      <span>Osman Esat - CV Asistanı</span>
+      <button id="chat-close" aria-label="Kapat">✕</button>
+    </div>
+
+    <div id="chat-messages">
+      <div class="bot-msg">
+        Merhaba! Ben Osman Esat'ın CV asistanıyım. Eğitim, deneyim, beceriler, projeler, diller veya iletişim bilgileri hakkında soru sorabilirsin.
+      </div>
+    </div>
+
+    <div class="quick-replies">
+      <button type="button" data-q="Eğitim">Eğitim</button>
+      <button type="button" data-q="Deneyim">Deneyim</button>
+      <button type="button" data-q="Projeler">Projeler</button>
+      <button type="button" data-q="Beceriler">Beceriler</button>
+      <button type="button" data-q="Diller">Diller</button>
+      <button type="button" data-q="İletişim">İletişim</button>
+    </div>
+
+    <form id="chat-form">
+      <input type="text" id="chat-input" placeholder="Bir soru yazın..." autocomplete="off" required />
+      <button type="submit">Gönder</button>
+    </form>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
